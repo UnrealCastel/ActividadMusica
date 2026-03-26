@@ -1,0 +1,88 @@
+/* ===== BODY ===== */
+body{
+    font-family: 'Lato', sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: white;
+}
+
+
+/* ===== TÍTULO PRINCIPAL ===== */
+h1{
+    background-color: #b8cd34;
+    color: white;
+    padding: 20px;
+    text-align: center;
+    margin: 0;
+}
+
+
+/* ===== CONTENEDOR CANCIÓN ===== */
+.cancion{
+    display: inline-block;
+    margin: 20px;
+    padding: 10px;
+    border-radius: 10px;
+    box-shadow: 4px 4px 20px 0px rgba(0,0,0,0.8);
+    -webkit-box-shadow: 4px 4px 20px 0px rgba(0,0,0,0.8);
+    background-color: white;
+    position: relative;
+}
+
+
+/* ===== TÍTULO CANCIÓN ===== */
+.titulo-cancion{
+    text-align: center;
+    position: relative;
+    top: 100px;
+    background-color: white;
+    color: #b8cd34;
+    padding: 10px;
+    font-size: 20pt;
+    text-transform: uppercase;
+    margin: 0;
+}
+
+
+/* ===== IMAGEN CANCIÓN ===== */
+.imagen-cancion{
+    display: block;
+    width: 100%;
+    margin: 20px 0;
+    border-radius: 5px;
+}
+
+
+/* ===== BOTÓN PLAY/PAUSE ===== */
+.boton-play-pause{
+    display: inline-block;
+    position: relative;
+    left: 50%;
+    transform: translateX(-50%);
+    text-decoration: none;
+    background-color: #b8cd34;
+    color: white;
+    font-weight: bold;
+    padding: 10px;
+    border-radius: 10px;
+}
+
+
+/* ===== ARTISTA ===== */
+.artista{
+    position: absolute;
+    top: 50px;
+    left: 50%;
+    transform: translateX(-50%);
+    font-weight: bold;
+}
+
+
+/* ===== FOOTER ===== */
+#footer{
+    text-align: center;
+    font-weight: bold;
+    border-top: 2px solid black;
+    padding: 10px;
+    margin-top: 30px;
+}
